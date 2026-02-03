@@ -1,0 +1,114 @@
+/* Main Window Background */
+QMainWindow, QWidget {
+    background-color: #2b2b2b;
+    color: #e0e0e0;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+/* Sidebar Styling */
+QFrame#sidebar {
+    background-color: #1e1e1e;
+    border-right: 1px solid #3c3c3c;
+}
+
+QPushButton.sidebar-btn {
+    background-color: transparent;
+    color: #a0a0a0;
+    text-align: left;
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+    border-radius: 0px;
+}
+
+QPushButton.sidebar-btn:hover {
+    background-color: #333333;
+    color: white;
+}
+
+QPushButton.sidebar-btn:checked {
+    background-color: #3b82f6; /* Accent Blue */
+    color: white;
+    border-left: 4px solid white;
+}
+
+/* Card Styling */
+QFrame.card {
+    background-color: #3c3c3c;
+    border-radius: 8px;
+    border: 1px solid #4a4a4a;
+}
+
+QLabel.card-title {
+    color: #a0a0a0;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+QLabel.card-value {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Table Styling */
+QTableWidget {
+    background-color: #3c3c3c;
+    gridline-color: #4a4a4a;
+    border: none;
+    border-radius: 8px;
+}
+
+QTableWidget::item {
+    padding: 5px;
+}
+
+QHeaderView::section {
+    background-color: #2b2b2b;
+    color: #e0e0e0;
+    padding: 5px;
+    border: none;
+    border-right: 1px solid #4a4a4a;
+    font-weight: bold;
+}
+
+/* General Buttons */
+QPushButton.primary-btn {
+    background-color: #3b82f6;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+QPushButton.primary-btn:hover {
+    background-color: #2563eb;
+}
+
+QPushButton.secondary-btn {
+    background-color: #4b5563;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+
+QPushButton.secondary-btn:hover {
+    background-color: #374151;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: #2b2b2b;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+}
+QScrollBar::handle:vertical {
+    background: #4a4a4a;
+    min-height: 20px;
+    border-radius: 5px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    background: none;
+}
